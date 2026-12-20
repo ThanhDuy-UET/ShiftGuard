@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "alpha": 0.1,
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71,
+    89,
+    107,
+    131,
+    151,
+    173
+  ],
+  "role_order": [
+    "train",
+    "design",
+    "source_ref",
+    "calibration",
+    "adapt_pool",
+    "test_pool"
+  ],
+  "datasets": {
+    "digits": [
+      540,
+      150,
+      200,
+      300,
+      270,
+      337
+    ],
+    "breast_cancer": [
+      170,
+      50,
+      65,
+      95,
+      80,
+      109
+    ]
+  },
+  "classifier": {
+    "name": "LogisticRegression",
+    "solver": "lbfgs",
+    "C": 1,
+    "max_iter": 3000,
+    "tol": 0.0001
+  },
+  "margin_quantiles": [
+    0.05,
+    0.25,
+    0.5
+  ],
+  "quantile_method": "inverted_cdf",
+  "main": {
+    "hard_quantile": 0.25,
+    "tilts": [
+      1,
+      2,
+      4,
+      8
+    ]
+  },
+  "stress": {
+    "hard_quantile": 0.05,
+    "tilts": [
+      64
+    ]
+  },
+  "methods": [
+    "split",
+    "oracle",
+    "estimated",
+    "shiftguard"
+  ],
+  "pseudocount": 0.5,
+  "weight_cap": 2,
+  "adaptation_ablation": {
+    "tilt": 8,
+    "fraction": 0.25,
+    "methods": [
+      "estimated",
+      "shiftguard"
+    ]
+  }
+}

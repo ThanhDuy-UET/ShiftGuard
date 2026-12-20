@@ -1,0 +1,21 @@
+digits          seed= 11 rows=144 ok=144
+digits          seed= 23 rows=144 ok=144
+digits          seed= 37 rows=144 ok=144
+digits          seed= 53 rows=144 ok=144
+digits          seed= 71 rows=144 ok=144
+digits          seed= 89 rows=144 ok=144
+digits          seed=107 rows=144 ok=144
+digits          seed=131 rows=144 ok=144
+digits          seed=151 rows=144 ok=144
+digits          seed=173 rows=144 ok=144
+breast_cancer   seed= 11 rows=144 ok=144
+breast_cancer   seed= 23 rows=144 ok=144
+breast_cancer   seed= 37 rows=144 ok=144
+breast_cancer   seed= 53 rows=144 ok=144
+breast_cancer   seed= 71 rows=144 ok=144
+breast_cancer   seed= 89 rows=144 ok=144
+breast_cancer   seed=107 rows=144 ok=144
+breast_cancer   seed=131 rows=144 ok=144
+breast_cancer   seed=151 rows=144 ok=144
+breast_cancer   seed=173 rows=144 ok=144
+Completed 2880 rows in 8.111 s

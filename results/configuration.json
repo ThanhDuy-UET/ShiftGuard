@@ -1,0 +1,137 @@
+{
+  "version": 2,
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71,
+    89,
+    107,
+    131,
+    151,
+    173
+  ],
+  "targets": [
+    0.9,
+    0.95
+  ],
+  "role_order": [
+    "train",
+    "design",
+    "source_ref",
+    "calibration",
+    "adapt_pool",
+    "test_pool"
+  ],
+  "datasets": {
+    "digits": {
+      "code": 0,
+      "classes": 10,
+      "sizes": [
+        540,
+        150,
+        200,
+        300,
+        270,
+        337
+      ],
+      "proxy": "negative_mean_ink"
+    },
+    "breast_cancer": {
+      "code": 1,
+      "classes": 2,
+      "sizes": [
+        170,
+        50,
+        65,
+        95,
+        80,
+        109
+      ],
+      "proxy": "mean_radius"
+    }
+  },
+  "classifiers": {
+    "logistic": {
+      "solver": "lbfgs",
+      "C": 1,
+      "max_iter": 3000,
+      "tol": 0.0001
+    },
+    "forest": {
+      "n_estimators": 160,
+      "min_samples_leaf": 2,
+      "max_features": "sqrt",
+      "n_jobs": 1
+    }
+  },
+  "shift_classifier": "logistic",
+  "margin_quantiles": [
+    0.05,
+    0.25,
+    0.5
+  ],
+  "quantile_method": "inverted_cdf",
+  "main": {
+    "hard_quantile": 0.25,
+    "tilts": [
+      1,
+      2,
+      4,
+      8
+    ]
+  },
+  "stress": {
+    "hard_quantile": 0.05,
+    "tilts": [
+      64
+    ]
+  },
+  "selection": {
+    "acceptance_floor": 0.08,
+    "slope": 2,
+    "offset": 1
+  },
+  "domain": {
+    "solver": "lbfgs",
+    "C": 1,
+    "max_iter": 2000,
+    "tol": 1e-08
+  },
+  "numerical_log_limit": 30,
+  "methods": [
+    "split",
+    "oracle",
+    "estimated",
+    "shiftguard"
+  ],
+  "weight_cap": 2,
+  "adaptation_ablation": {
+    "tilt": 8,
+    "fraction": 0.25,
+    "methods": [
+      "estimated",
+      "shiftguard"
+    ]
+  },
+  "clipping_ablation": {
+    "conditions": [
+      [
+        "main",
+        8
+      ],
+      [
+        "stress",
+        64
+      ]
+    ],
+    "extra_caps": [
+      1,
+      1.5,
+      3,
+      5,
+      10
+    ]
+  }
+}

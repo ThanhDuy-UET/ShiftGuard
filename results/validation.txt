@@ -1,0 +1,7 @@
+PASS configuration and experiment matrix: 2880 unique rows, {'ok': 2880}
+PASS disjoint roles, nested selection, subset, weights and ESS: 20 splits
+PASS metrics, baseline masks, monotonicity and 17280 class records
+PASS alternate weighted tail calculation: 2880 mask hashes and infinity rates
+PASS 288 aggregate rows, paired summaries and clipping grid
+PASS 14 PDF/PNG pairs, PNG integrity and 300 dpi resolution
+PASS independent repeat: exact split IDs, masks, weights, class counts and all non-timing run fields

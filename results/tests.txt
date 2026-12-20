@@ -1,0 +1,32 @@
+............................                                             [100%]
+=================================== PASSES ====================================
+=========================== short test summary info ===========================
+PASSED tests/test_conformal.py::test_score_labels
+PASSED tests/test_conformal.py::test_split_rank_and_infinity
+PASSED tests/test_conformal.py::test_weighted_order_including_infinity_and_ties
+PASSED tests/test_conformal.py::test_unit_weights_and_scale_invariance[0.5]
+PASSED tests/test_conformal.py::test_unit_weights_and_scale_invariance[0.9]
+PASSED tests/test_conformal.py::test_unit_weights_and_scale_invariance[0.95]
+PASSED tests/test_conformal.py::test_weighted_against_expanded_integer_measure
+PASSED tests/test_conformal.py::test_invalid_weights_rejected[w0]
+PASSED tests/test_conformal.py::test_invalid_weights_rejected[w1]
+PASSED tests/test_conformal.py::test_invalid_weights_rejected[w2]
+PASSED tests/test_conformal.py::test_invalid_weights_rejected[w3]
+PASSED tests/test_conformal.py::test_prediction_sets_including_empty_full_and_ties
+PASSED tests/test_conformal.py::test_oracle_coverage_exact_enumeration
+PASSED tests/test_metrics_ratios.py::test_domain_prior_correction_for_unequal_sample_sizes
+PASSED tests/test_metrics_ratios.py::test_domain_ratio_matches_known_two_cell_odds
+PASSED tests/test_metrics_ratios.py::test_stabilization_applies_to_both_sides
+PASSED tests/test_metrics_ratios.py::test_ess_and_error_are_scale_invariant
+PASSED tests/test_metrics_ratios.py::test_metrics_missing_classes_and_empty_sets
+PASSED tests/test_pipeline.py::test_roles_and_shared_shift_streams
+PASSED tests/test_pipeline.py::test_permuting_heldout_labels_cannot_change_predictions
+PASSED tests/test_pipeline.py::test_empty_adaptation_does_not_drop_oracle_or_retry
+PASSED tests/test_pipeline.py::test_test_labels_only_loaded_after_every_prediction
+PASSED tests/test_review.py::test_split_decimal_rank_is_integer
+PASSED tests/test_review.py::test_atom_at_and_immediately_above_alpha
+PASSED tests/test_review.py::test_finite_weights_with_overflowing_sum
+PASSED tests/test_review.py::test_acceptance_matches_oracle_in_both_pools[digits-negative_mean_ink]
+PASSED tests/test_review.py::test_acceptance_matches_oracle_in_both_pools[breast_cancer-mean_radius]
+PASSED tests/test_review.py::test_calibration_labels_do_not_fit_models_or_weights
+28 passed in 1.59s
